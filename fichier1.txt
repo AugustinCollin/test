@@ -3,3 +3,4 @@ injufhe
 troisiéme ligne fichier 1
 ligne spéciale pour la nouvelle fonction
 ajout fonction sur la branche
+<<<<<<< ceci est une ereur >>>>>>>
